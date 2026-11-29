@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio Mulya Djaya Winata - Teknik Informatika, IT Support, dan pengembangan aplikasi.">
+  <title>Mulya Djaya Winata | Portofolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigasi utama">
+      <a class="brand nav-brand" href="#beranda">
+        <span class="brand-monogram">MDW<span>.</span></span>
+        <span class="brand-caption">PORTOFOLIO<br>TEKNIK INFORMATIKA</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#tentang">Tentang</a>
+        <a href="#keahlian">Keahlian</a>
+        <a href="#proyek">Proyek</a>
+        <a href="#pendidikan">Pendidikan</a>
+        <a href="#kontak" class="nav-contact">Hubungi saya</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Terbuka untuk kesempatan kerja</p>
+          <h1>Halo, saya <span>Mulya Djaya Winata.</span></h1>
+          <p class="hero-role">Lulusan bidang Teknik Informatika · IT Support · Pengembangan Aplikasi</p>
+          <p class="hero-description">
+            Saya tertarik pada pemeliharaan komputer, pemecahan masalah teknis, jaringan dasar,
+            serta pengembangan aplikasi. Saya senang mempelajari hal baru dan menerapkannya
+            melalui proyek maupun pekerjaan langsung.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#proyek">Lihat proyek <span>↗</span></a>
+            <a class="text-link" href="#kontak">Hubungi saya <span>→</span></a>
+          </div>
+          <div class="hero-meta">
+            <span><i class="meta-line"></i> Bogor, Jawa Barat</span>
+            <span><i class="meta-line"></i> Teknik Informatika</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="photo-frame">
+            <!-- GANTI FOTO PROFIL: simpan foto di folder assets, lalu ubah src di bawah ini. -->
+            <img src="assets/jaya.jpg" alt="Foto profil Mulya" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+            <div class="photo-placeholder">
+              <span class="placeholder-icon">+</span>
+              <strong>Foto profil</strong>
+              <small>Ganti dengan foto sendiri</small>
+            </div>
+          </div>
+          <div class="floating-note note-top">
+            <span class="note-symbol">⌘</span>
+            <span><strong>Problem solving</strong><small>Belajar lewat praktik</small></span>
+          </div>
+          <div class="floating-note note-bottom">
+            <span class="note-symbol note-green">✓</span>
+            <span><strong>Terus berkembang</strong><small>Teknologi & pembelajaran</small></span>
+          </div>
+          <div class="visual-decoration"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro-strip">
+      <div class="container strip-inner">
+        <p>Bidang yang saya minati</p>
+        <div class="strip-items"><span>IT Support</span><b>·</b><span>Computer Maintenance</span><b>·</b><span>Networking</span><b>·</b><span>Web Development</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="tentang">
+      <div class="container two-column">
+        <div>
+          <p class="section-kicker">01 / TENTANG SAYA</p>
+          <h2>Teknologi yang berguna dimulai dari <em>memahami masalah.</em></h2>
+        </div>
+        <div class="about-content">
+          <p>
+            Saya memiliki latar belakang pendidikan Teknik Informatika dari Universitas Nasional.
+            Ketertarikan saya berada pada bidang dukungan teknis dan pengembangan teknologi,
+            mulai dari menangani kendala perangkat komputer hingga membuat aplikasi sederhana.
+          </p>
+          <p>
+            Dalam mengerjakan sesuatu, saya berusaha memahami kebutuhan terlebih dahulu,
+            melakukan pemeriksaan secara bertahap, lalu mencari solusi yang sesuai. Saya juga
+            tertarik berbagi pengetahuan komputer melalui kegiatan pembelajaran dan praktik.
+          </p>
+          <div class="about-facts">
+            <div><strong>2022–2026</strong><span>Periode pendidikan</span></div>
+            <div><strong>3.62</strong><span>IPK</span></div>
+            <div><strong>Bogor</strong><span>Jawa Barat</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="keahlian">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="section-kicker">02 / KEAHLIAN</p><h2>Hal yang saya pelajari<br>dan kerjakan.</h2></div>
+          <p class="section-aside">Kemampuan berikut saya kembangkan melalui perkuliahan, latihan mandiri, dan pengerjaan proyek.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-icon">01</div>
+            <h3>IT Support & Hardware</h3>
+            <p>Instalasi perangkat keras dan perangkat lunak, pemeriksaan komputer, serta penanganan kendala dasar.</p>
+            <div class="tags"><span>Windows</span><span>Hardware</span><span>Troubleshooting</span><span>Software</span></div>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon">02</div>
+            <h3>Jaringan Komputer</h3>
+            <p>Memahami konsep jaringan lokal dan dasar pemeriksaan konektivitas perangkat.</p>
+            <div class="tags"><span>LAN</span><span>TCP/IP</span><span>DNS</span><span>DHCP</span></div>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon">03</div>
+            <h3>Pengembangan Aplikasi</h3>
+            <p>Pengalaman membuat aplikasi web dan menghubungkan aplikasi dengan basis data.</p>
+            <div class="tags"><span>PHP</span><span>Laravel</span><span>MySQL</span><span>HTML</span><span>CSS</span></div>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon">04</div>
+            <h3>Python & Computer Vision</h3>
+            <p>Menggunakan Python untuk pengolahan citra dan eksperimen deteksi objek.</p>
+            <div class="tags"><span>Python</span><span>OpenCV</span><span>YOLOv8</span><span>Raspberry Pi</span></div>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon">05</div>
+            <h3>Aplikasi Perkantoran</h3>
+            <p>Menggunakan aplikasi perkantoran untuk kebutuhan dokumen, pengolahan data, dan presentasi.</p>
+            <div class="tags"><span>Microsoft Word</span><span>Excel dasar</span><span>PowerPoint</span></div>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon">06</div>
+            <h3>Pembelajaran Komputer</h3>
+            <p>Minat pada penyampaian materi komputer secara bertahap melalui penjelasan dan praktik.</p>
+            <div class="tags"><span>Materi komputer</span><span>Praktik lab</span><span>Dokumentasi</span></div>
+          </article>
+        </div>
+        <p class="skills-note">Catatan: tingkat penguasaan setiap teknologi berbeda. Saya terus meningkatkan kemampuan melalui latihan dan proyek.</p>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="proyek">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="section-kicker">03 / PROYEK</p><h2>Beberapa hal yang<br>pernah saya kerjakan.</h2></div>
+          <p class="section-aside">Proyek akademik dan latihan pengembangan yang menunjukkan proses belajar serta penerapan teknologi.</p>
+        </div>
+
+        <div class="project-list">
+          <article class="project-card project-featured">
+            <div class="project-media media-blue">
+              <video src="assets/jaya.mp4" controls autoplay muted loop playsinline preload="auto" aria-label="Demo sistem deteksi kendaraan YOLOv8" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"></video>
+              <div class="media-placeholder"><span>01</span><small>Video demo tidak dapat dimuat</small></div>
+            </div>
+            <div class="project-info">
+              <p class="project-type">PROYEK UNGGULAN · COMPUTER VISION</p>
+              <h3>Sistem Deteksi Kecepatan Kendaraan Berbasis Kamera Real-Time</h3>
+              <p>Proyek akademik yang berfokus pada deteksi kendaraan dari kamera dan estimasi kecepatan secara real-time.</p>
+              <dl class="project-details">
+                <div><dt>Fokus</dt><dd>Deteksi & estimasi kecepatan</dd></div>
+                <div><dt>Pemrosesan</dt><dd>YOLOv8 · OpenCV</dd></div>
+                <div><dt>Perangkat</dt><dd>Camera Webcam</dd></div>
+              </dl>
+              <a class="project-link" href="#kontak">Diskusikan proyek ini <span>↗</span></a>
+            </div>
+          </article>
+
+          <div class="project-secondary-grid">
+            <article class="project-card project-secondary">
+              <div class="project-media media-cream">
+                <img src="assets/project-jobfair.png" alt="Tampilan aplikasi web Job Fair" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+                <div class="media-placeholder project-cover project-cover-jobfair"><span>JOB<br>FAIR</span><small>Aplikasi web lowongan & lamaran kerja</small></div>
+              </div>
+              <div class="project-info">
+                <p class="project-type">PENGEMBANGAN WEB</p>
+                <h3>Aplikasi Website Job Fair</h3>
+                <p>Aplikasi web untuk mengelola data pengguna, lowongan pekerjaan, dan proses lamaran melalui basis data.</p>
+                <div class="tags"><span>Laravel</span><span>PHP</span><span>MySQL</span></div>
+                <a class="project-link" href="#kontak">Diskusikan proyek ini <span>↗</span></a>
+              </div>
+            </article>
+
+            <article class="project-card project-secondary">
+              <div class="project-media media-green">
+                <video src="assets/mulya.mp4" controls autoplay muted loop playsinline preload="metadata" aria-label="Video prototipe Smart Door Lock berbasis IoT" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"></video>
+                <div class="media-placeholder project-cover project-cover-smartlock"><span>SMART<br>LOCK</span><small>Video Smart Door Lock tidak dapat dimuat</small></div>
+              </div>
+              <div class="project-info">
+                <p class="project-type">INTERNET OF THINGS</p>
+                <h3>Smart Door Lock</h3>
+                <p>Proyek perangkat kunci pintu pintar yang menggunakan RFID, FACE ID dan menggabungkan konsep IoT, perangkat elektronik, dan pemrograman.</p>
+                <div class="tags"><span>IoT</span><span>Mikrokontroler</span><span>Elektronika</span></div>
+                <a class="project-link" href="#kontak">Diskusikan proyek ini <span>↗</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education-section" id="pendidikan">
+      <div class="container two-column">
+        <div>
+          <p class="section-kicker">04 / PENDIDIKAN</p>
+          <h2>Perjalanan pendidikan.</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-date">2022 — 2026</span>
+            <h3>Universitas Nasional</h3>
+            <p>S1 Teknik Informatika · IPK 3.62</p>
+            <small></small>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-date">2015 — 2022</span>
+            <h3>MA Ummul Quro Al-Islami</h3>
+            <p>Jurusan Ilmu Pengetahuan Sosial (IPS)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience-section">
+      <div class="container two-column">
+        <div>
+          <p class="section-kicker">05 / PENGALAMAN</p>
+          <h2>Pengalaman dan aktivitas.</h2>
+        </div>
+        <div class="experience-content">
+          <article class="experience-item">
+            <span class="experience-label">DUKUNGAN TEKNIS</span>
+            <h3>Freelance IT Support</h3>
+            <p>Melakukan instalasi hardware dan software PC/laptop serta membantu pemeriksaan dan penanganan masalah perangkat komputer.</p>
+          </article>
+          <article class="experience-item">
+            <span class="experience-label">PENGALAMAN KERJA</span>
+            <h3>Pengalaman di lingkungan kerja operasional</h3>
+            <p>Web Developer – Winni Code Berperan dalam pengembangan website Job Fair menggunakan framework Laravel dan database MySQL. Bertanggung jawab dalam membangun fitur pengelolaan lowongan pekerjaan, sistem pendaftaran dan lamaran kerja, serta pengelolaan data menggunakan Laravel Migration. </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="kontak">
+      <div class="container contact-box">
+        <div>
+          <p class="section-kicker">06 / KONTAK</p>
+          <h2>Ada pekerjaan atau<br>proyek yang ingin dibahas?</h2>
+          <p class="contact-copy">Saya terbuka untuk kesempatan kerja, kolaborasi, dan diskusi seputar dukungan teknis maupun pengembangan aplikasi.</p>
+          <div class="contact-highlights">
+            <div><span>LOKASI</span><strong>Bogor, Jawa Barat</strong></div>
+            <div><span>MINAT</span><strong>IT Support & Pengembangan Aplikasi</strong></div>
+          </div>
+        </div>
+        <div class="contact-details">
+          <p class="contact-channel-label">Silakan hubungi saya melalui</p>
+          <!-- GANTI alamat email dan nomor WhatsApp sesuai akun milikmu. -->
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mulyadjayawinata139%40gmail.com" class="contact-row" target="_blank" rel="noopener"><span>Email</span><strong>mulyadjayawinata139@gmail.com ↗</strong></a>
+          <a href="https://wa.me/6285718516687" class="contact-row" target="_blank" rel="noopener"><span>WhatsApp</span><strong>+62 857-1851-6687 ↗</strong></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#beranda">MDW<span>.</span></a>
+      <p>© <span id="year"></span> Mulya Djaya Winata. Dibuat dengan HTML, CSS, dan JavaScript.</p>
+      <a href="#beranda" class="back-top">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

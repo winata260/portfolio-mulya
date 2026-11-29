@@ -1,0 +1,65 @@
+// Navigasi mobile
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+  const isOpen = navLinks.classList.toggle("open");
+  menuToggle.setAttribute("aria-expanded", isOpen);
+});
+
+// Tutup menu setelah salah satu tautan dipilih
+document.querySelectorAll("#navLinks a").forEach((link) => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+  });
+});
+
+// Tahun footer otomatis mengikuti tahun sekarang
+document.getElementById("year").textContent = new Date().getFullYear();
+
+
+// Animasi elemen saat masuk dan keluar dari area layar ketika halaman digulir.
+// Jika browser tidak mendukung IntersectionObserver, elemen tetap ditampilkan.
+const revealSelectors = [
+  ".hero-copy",
+  ".hero-visual",
+  ".strip-inner",
+  "#tentang .two-column > *",
+  ".section-heading",
+  ".skill-card",
+  ".project-card",
+  ".timeline-item",
+  ".experience-item",
+  ".contact-box > *"
+];
+
+const revealElements = document.querySelectorAll(revealSelectors.join(", "));
+
+revealElements.forEach((element, index) => {
+  element.classList.add("reveal");
+
+  // Beri jeda tipis pada kartu agar tidak muncul bersamaan secara kaku.
+  if (element.classList.contains("skill-card") || element.classList.contains("project-card")) {
+    element.classList.add(`reveal-delay-${(index % 3) + 1}`);
+  }
+});
+
+if ("IntersectionObserver" in window) {
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+      } else {
+        entry.target.classList.remove("is-visible");
+      }
+    });
+  }, {
+    threshold: 0.12,
+    rootMargin: "0px 0px -35px 0px"
+  });
+
+  revealElements.forEach((element) => revealObserver.observe(element));
+} else {
+  revealElements.forEach((element) => element.classList.add("is-visible"));
+}
