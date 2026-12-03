@@ -388,11 +388,12 @@ h2 em { color: var(--green); font-family: var(--serif); font-weight: 400; }
   .text-link, .text-link span { transition: none; }
   .text-link:hover, .text-link:hover span { transform: none; }
   .project-link {
-    transition: background-color .18s ease, border-color .18s ease, box-shadow .18s ease;
+    transition: transform .16s ease, background-color .18s ease, border-color .18s ease, box-shadow .18s ease;
   }
-  .project-link span { transition: none; }
-  .project-link:hover, .project-link:focus-visible, .project-link:active,
-  .project-link:hover span, .project-link:focus-visible span { transform: none; }
+  .project-link span { transition: transform .16s ease; }
+  .project-link:hover, .project-link:focus-visible { transform: translateY(-2px) scale(1.02); }
+  .project-link:hover span, .project-link:focus-visible span { transform: translate(1px, -1px); }
+  .project-link:active { transform: scale(.99); }
   .project-link:active {
     border-color: var(--project-link-hover);
     background: var(--project-link-hover);
