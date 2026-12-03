@@ -29,6 +29,7 @@ const revealSelectors = [
   ".section-heading",
   ".skill-card",
   ".project-card",
+  ".certificate-card",
   ".timeline-item",
   ".experience-item",
   ".contact-box > *"
@@ -40,7 +41,7 @@ revealElements.forEach((element, index) => {
   element.classList.add("reveal");
 
   // Beri jeda tipis pada kartu agar tidak muncul bersamaan secara kaku.
-  if (element.classList.contains("skill-card") || element.classList.contains("project-card")) {
+  if (element.classList.contains("skill-card") || element.classList.contains("project-card") || element.classList.contains("certificate-card")) {
     element.classList.add(`reveal-delay-${(index % 3) + 1}`);
   }
 });
