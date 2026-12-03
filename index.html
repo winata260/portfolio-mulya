@@ -220,13 +220,15 @@
       <div class="container">
         <div class="section-heading">
           <div><p class="section-kicker">04 / SERTIFIKAT</p><h2>Sertifikasi dan<br>pelatihan.</h2></div>
-          <p class="section-aside">Dokumentasi sertifikat yang mendukung kompetensi dan proses pembelajaran saya.</p>
+          <p class="section-aside">Dokumentasi sertifikat yang mendukung kompetensi dan proses pembelajaran saya. Klik gambar untuk melihat lebih jelas.</p>
         </div>
 
         <div class="certificates-grid">
           <article class="certificate-card">
             <div class="certificate-preview">
-              <img src="assets/Serti1.jpg" alt="Sertifikat 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+              <button class="certificate-zoom" type="button" aria-label="Perbesar sertifikat kompetensi Junior Web Developer">
+                <img src="assets/Serti1.jpg" alt="Sertifikat Kompetensi Junior Web Developer BNSP" onerror="this.closest('.certificate-zoom').hidden = true; this.closest('.certificate-preview').querySelector('.certificate-placeholder').style.display = 'grid';">
+              </button>
               <div class="certificate-placeholder" style="display: none;">
                 <span class="certificate-number">01</span>
                 <strong>Sertifikat</strong>
@@ -242,7 +244,9 @@
 
           <article class="certificate-card">
             <div class="certificate-preview">
-              <img src="assets/serti2.jpg" alt="Sertifikat 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+              <button class="certificate-zoom" type="button" aria-label="Perbesar sertifikat Google Cloud">
+                <img src="assets/serti2.jpg" alt="Google Cloud badges untuk Computing Foundations dan Data Analytics" onerror="this.closest('.certificate-zoom').hidden = true; this.closest('.certificate-preview').querySelector('.certificate-placeholder').style.display = 'grid';">
+              </button>
               <div class="certificate-placeholder" style="display: none;">
                 <span class="certificate-number">02</span>
                 <strong>Sertifikat</strong>
@@ -258,7 +262,9 @@
 
           <article class="certificate-card">
             <div class="certificate-preview">
-              <img src="assets/serti3.jpg" alt="Sertifikat 3" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+              <button class="certificate-zoom" type="button" aria-label="Perbesar sertifikat magang Winni Code">
+                <img src="assets/serti3.jpg" alt="Sertifikat magang Winni Code atas nama Mulya Djaya Winata" onerror="this.closest('.certificate-zoom').hidden = true; this.closest('.certificate-preview').querySelector('.certificate-placeholder').style.display = 'grid';">
+              </button>
               <div class="certificate-placeholder" style="display: none;">
                 <span class="certificate-number">03</span>
                 <strong>Sertifikat</strong>
@@ -346,6 +352,12 @@
       <a href="#beranda" class="back-top"><span>Kembali ke atas</span><span class="back-top-icon" aria-hidden="true">↑</span></a>
     </div>
   </footer>
+
+  <dialog class="certificate-lightbox" id="certificateLightbox" aria-labelledby="certificateLightboxCaption">
+    <button class="certificate-lightbox-close" type="button" aria-label="Tutup pratinjau">×</button>
+    <img class="certificate-lightbox-image" alt="">
+    <p class="certificate-lightbox-caption" id="certificateLightboxCaption"></p>
+  </dialog>
 
   <script src="script.js"></script>
 </body>

@@ -64,3 +64,35 @@ if ("IntersectionObserver" in window) {
 } else {
   revealElements.forEach((element) => element.classList.add("is-visible"));
 }
+
+const certificateLightbox = document.getElementById("certificateLightbox");
+
+if (certificateLightbox) {
+  const certificateLightboxImage = certificateLightbox.querySelector(".certificate-lightbox-image");
+  const certificateLightboxCaption = certificateLightbox.querySelector(".certificate-lightbox-caption");
+  const certificateLightboxClose = certificateLightbox.querySelector(".certificate-lightbox-close");
+
+  document.querySelectorAll(".certificate-zoom").forEach((button) => {
+    button.addEventListener("click", () => {
+      const image = button.querySelector("img");
+      const title = button.closest(".certificate-card").querySelector("h3");
+
+      certificateLightboxImage.src = image.currentSrc || image.src;
+      certificateLightboxImage.alt = image.alt;
+      certificateLightboxCaption.textContent = title.textContent;
+      certificateLightbox.showModal();
+    });
+  });
+
+  certificateLightboxClose.addEventListener("click", () => certificateLightbox.close());
+  certificateLightbox.addEventListener("click", (event) => {
+    if (event.target === certificateLightbox) certificateLightbox.close();
+  });
+  certificateLightbox.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && certificateLightbox.open) {
+      event.preventDefault();
+      certificateLightbox.close();
+    }
+  });
+  certificateLightbox.addEventListener("close", () => certificateLightboxImage.removeAttribute("src"));
+}
