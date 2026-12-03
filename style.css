@@ -245,21 +245,42 @@ h2 em { color: var(--green); font-family: var(--serif); font-weight: 400; }
   background: var(--project-link-bg);
   font-size: 12px;
   font-weight: 700;
-  transition: transform .25s cubic-bezier(.34, 1.56, .64, 1), background .2s, border-color .2s, box-shadow .2s;
+  transition: transform .38s cubic-bezier(.2, 1.4, .4, 1), background-color .24s ease, border-color .24s ease, color .24s ease, box-shadow .24s ease;
 }
 .project-link:hover, .project-link:focus-visible {
-  transform: translateY(-4px) scale(1.04);
+  transform: translateY(-7px) scale(1.08);
   border-color: var(--project-link-hover);
   background: var(--project-link-hover);
-  box-shadow: 0 10px 24px rgba(41, 75, 56, .16);
+  color: var(--project-link-hover-color);
+  box-shadow: 0 14px 28px rgba(41, 75, 56, .24), 0 0 0 3px var(--project-link-border);
+  animation: project-link-pop .55s cubic-bezier(.2, 1.4, .4, 1), project-link-hover-bob .75s .55s ease-in-out infinite alternate;
 }
 .project-link:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
 .project-link:active { transform: translateY(0) scale(.98); }
-.project-link span { transition: transform .2s ease; }
-.project-link:hover span, .project-link:focus-visible span { transform: translate(2px, -2px); }
+.project-link span { transition: transform .28s cubic-bezier(.2, 1.4, .4, 1); }
+.project-link:hover span, .project-link:focus-visible span {
+  transform: translate(5px, -4px);
+  animation: project-arrow-pop .4s ease-out;
+}
+@keyframes project-link-pop {
+  0% { transform: translateY(0) scale(1); }
+  48% { transform: translateY(-12px) scale(1.12); }
+  72% { transform: translateY(-5px) scale(1.04); }
+  100% { transform: translateY(-7px) scale(1.08); }
+}
+@keyframes project-link-hover-bob {
+  from { transform: translateY(-7px) scale(1.08); }
+  to { transform: translateY(-11px) scale(1.1); }
+}
+@keyframes project-arrow-pop {
+  0% { transform: translate(0, 0); }
+  60% { transform: translate(8px, -7px); }
+  100% { transform: translate(5px, -4px); }
+}
 .project-featured {
   --project-link-bg: #edf3f3;
-  --project-link-hover: #dce8e8;
+  --project-link-hover: #456b75;
+  --project-link-hover-color: #fffdf8;
   --project-link-border: #d3e2e0;
   grid-template-columns: 1.05fr .95fr;
   min-height: 370px;
@@ -274,12 +295,14 @@ h2 em { color: var(--green); font-family: var(--serif); font-weight: 400; }
 .project-secondary { grid-template-columns: 1fr; min-height: 0; }
 .project-secondary:first-child {
   --project-link-bg: #f5f0e7;
-  --project-link-hover: #eee8dc;
+  --project-link-hover: #766343;
+  --project-link-hover-color: #fffdf8;
   --project-link-border: #e6ded0;
 }
 .project-secondary:last-child {
   --project-link-bg: #edf2eb;
-  --project-link-hover: #e1eadd;
+  --project-link-hover: #456b55;
+  --project-link-hover-color: #fffdf8;
   --project-link-border: #d9e3d6;
 }
 .project-secondary .project-media { min-height: 205px; }
@@ -388,16 +411,27 @@ h2 em { color: var(--green); font-family: var(--serif); font-weight: 400; }
   .text-link, .text-link span { transition: none; }
   .text-link:hover, .text-link:hover span { transform: none; }
   .project-link {
-    transition: transform .16s ease, background-color .18s ease, border-color .18s ease, box-shadow .18s ease;
+    transition: transform .2s ease, background-color .18s ease, border-color .18s ease, color .18s ease, box-shadow .18s ease;
   }
-  .project-link span { transition: transform .16s ease; }
-  .project-link:hover, .project-link:focus-visible { transform: translateY(-2px) scale(1.02); }
-  .project-link:hover span, .project-link:focus-visible span { transform: translate(1px, -1px); }
+  .project-link span { transition: transform .18s ease; }
+  .project-link:hover, .project-link:focus-visible {
+    transform: translateY(-4px) scale(1.05);
+    animation: project-link-pop-reduced .3s ease-out;
+  }
+  .project-link:hover span, .project-link:focus-visible span {
+    transform: translate(3px, -2px);
+    animation: none;
+  }
   .project-link:active { transform: scale(.99); }
   .project-link:active {
     border-color: var(--project-link-hover);
     background: var(--project-link-hover);
     box-shadow: inset 0 0 0 2px var(--project-link-border);
+  }
+  @keyframes project-link-pop-reduced {
+    0% { transform: translateY(0) scale(1); }
+    55% { transform: translateY(-5px) scale(1.07); }
+    100% { transform: translateY(-4px) scale(1.05); }
   }
   .reveal,
   .reveal.is-visible,
